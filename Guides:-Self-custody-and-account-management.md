@@ -1,3 +1,5 @@
+# Setup
+
 In this guide, we will go through step-by-step instructions on how to manage your Celo assets (CELO, cUSD, etc...) on your own without an intermediary.
 
 **NOTE** When you decide to self-custody, while you gain full control, you also do take on the full risk and responsibility for your own assets.
