@@ -2,7 +2,7 @@
 
 In this guide we will go through step-by-step instructions on how to manage your Celo assets (CELO, cUSD, etc...) on your own without an intermediary.
 
-**NOTE** When you decide to self-custody your assets, you gain full control over them. However, you also take on the full risk and responsibility for your own assets. Make sure you understand the risks, and you follow best account management and security practices to avoid theft, or accidental loss of your funds.
+**NOTE** When you decide to self-custody your assets, you gain full control over them. However, you also take on the full risk and responsibility for your own assets. Make sure you understand the risks and you follow best account management and security practices to avoid theft, or accidental loss of your funds.
 
 ## Step 1: Download Celo Terminal
 
