@@ -8,7 +8,7 @@ In this guide we will go through step-by-step instructions on how to manage your
 
 Download latest Celo Terminal from: https://celoterminal.com
 
-## Step 2: Create or import an Account
+## Step 2: Create or import an account
 
 Decide what type of an account you want to use:
 * If you have a [Ledger Hardware wallet](https://www.ledger.com/), you can use that to connect to Celo Terminal.
@@ -31,3 +31,18 @@ Use `Send / Receive` app to test out sending and receiving CELO or cUSD tokens t
 * Keep backups of your locally stored accounts:
   - Option 1: Use a strong, unique password in Celo Terminal, and backup your accounts database to Dropbox or other similar service. Use 2FA (2 factor authorization) for the cloud service that you use for backups.
   - Option 2: Keep physical (i.e. written down on a piece of paper) backups of your mnemonic phrases somewhere safe.
+* Do not subscribe to Celo Terminal "beta" upgrades:
+  - We appreciate all our users who help us test the "beta" releases. However, "beta versions always have higher chance
+to have bugs or unexpected issues. If security is your highest priority, we recommend not subscribing to "beta" upgrades.
+
+# Advanced security
+
+## Use local blockchain client
+
+By default, Celo Terminal connects to [cLabs Forno](https://docs.celo.org/developer-guide/forno] node to 
+interact with the Celo network. If you want to avoid any centralized dependency on cLabs, you can run your
+own local blockchain node and have Celo Terminal connect to that instead. 
+
+* [Setup full node](https://docs.celo.org/getting-started/mainnet/running-a-full-node-in-mainnet)
+* Click network indicator in top-left of Celo Terminal and point it to local node: (e.x. `http://localhost:8545`)
+
