@@ -39,7 +39,7 @@ priority, we recommend not installing the **`beta`** releases.
 
 ## Use local blockchain client
 
-By default, Celo Terminal connects to [cLabs Forno](https://docs.celo.org/developer-guide/forno] node to 
+By default, Celo Terminal connects to [cLabs Forno](https://docs.celo.org/developer-guide/forno) node to 
 interact with the Celo network. If you want to avoid any centralized dependency on cLabs, you can run your
 own local blockchain node and have Celo Terminal connect to that instead. 
 
