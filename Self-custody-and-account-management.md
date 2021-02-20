@@ -31,9 +31,9 @@ Use `Send / Receive` app to test out sending and receiving CELO or cUSD tokens t
 * Keep backups of your locally stored accounts:
   - Option 1: Use a strong, unique password in Celo Terminal, and backup your accounts database to Dropbox or other similar service. Use 2FA (2 factor authorization) for the cloud service that you use for backups.
   - Option 2: Keep physical (i.e. written down on a piece of paper) backups of your mnemonic phrases somewhere safe.
-* Do not subscribe to Celo Terminal "beta" upgrades:
-  - We appreciate all our users who help us test the "beta" releases. However, "beta versions always have higher chance
-to have bugs or unexpected issues. If security is your highest priority, we recommend not subscribing to "beta" upgrades.
+* Do not subscribe to Celo Terminal **`beta`** upgrades:
+  - **`Beta`** versions always have higher chance to have bugs or unexpected issues. If security is your absolute highest 
+priority, we recommend not installing the **`beta`** releases.
 
 # Advanced security
 
