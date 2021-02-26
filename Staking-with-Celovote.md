@@ -18,7 +18,7 @@ To use Celovote service, you will need to lock at least 100 CELO. Use `Locker` a
 
 ## Step 2: Authorize with Celovote
 
-Install Celovote app by clicking "More apps" and adding Celovote app to your Terminal. Once you authorize Celovote, you should see votes being cast on your behalf. Votes will also be automatically activated after an epoch to start earning rewards. 
+Install Celovote app by clicking "More apps" and adding Celovote app to your Terminal. Once you authorize Celovote, you should see votes being cast on your behalf. Votes will be activated automatically after an epoch to start earning rewards. 
 
 ## Step 3: Locking more CELO or unlocking CELO 
 
