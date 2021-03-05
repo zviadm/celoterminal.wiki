@@ -18,9 +18,11 @@ To use Celovote service, you will need to lock at least 100 CELO. Use `Locker` a
 
 ## Step 2: Authorize with Celovote
 
-Install Celovote app by clicking "More apps" and adding Celovote app to your Terminal. Once you authorize Celovote, you should see votes being cast on your behalf. Votes will be activated automatically after an epoch to start earning rewards. 
+Install Celovote app by clicking "More apps" and adding Celovote app to your Terminal. Once you authorize Celovote, you should see votes being cast on your behalf. Votes will be activated automatically after an epoch to start earning rewards.
 
-## Step 3: Locking more CELO or unlocking CELO 
+![Celovote screenshot](images/screenshot-celovote.png)
+
+## Step 3: Locking more CELO or unlocking CELO
 
 You can lock up more CELO at any time. Celovote will automatically cast votes and activate them on your behalf. You can also unlock CELO at any point in time. However, unlocking takes 3 days to process, so you will need to wait 3 days before you can withdraw back your CELO tokens.
 
