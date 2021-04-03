@@ -31,12 +31,10 @@ provides other functionality to change owners, signature requirements, and other
 
 # Recommendations for creating MultiSig accounts
 
-When creating MultiSig accounts it is important to test to make sure all owners can confirm transactions.
-
-We recommend following these steps when creating an account:
-* In "Create MultiSig" window set "Signatures required to change MultiSig properties" to number of configured of owners.
+We recommend following these steps when creating a new MultiSig account:
+* In "Create MultiSig" window, set "Signatures required to change MultiSig properties" to number of configured owners.
 * Once MultiSig is created, using MultiSig app, submit a transaction to change required signatures to actual desired amount.
 * All owners will have to confirm the transaction for it to succeed.
 
-These steps are useful to make sure all MultiSig owners are familiar with the app and tests that all owners are
-capable of signing transactions.
+These extra steps are useful to make sure all MultiSig owners are familiar with the app and it also tests that all 
+owners are capable of signing/confirming transactions.
